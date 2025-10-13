@@ -1,4 +1,4 @@
-import { nanomine, peacock } from "../assets/images"
+import { nanomine, adis } from "../assets/images"
 import { aiqs, aora, cineversse, homehive, leaselink, postify } from "../assets/projectIcons"
 import { angular, css, express, git, github, html, javascript, mongodb, motion, mui, nextjs, nodejs, react, reactnative, redux, sass, tailwindcss, typescript, zustand } from "../assets/skillIcons"
 import { email, linkedin, twitter, x } from "../assets/socialIcons"
@@ -106,7 +106,7 @@ export const experience = [
     {
         title: "Full stack Developer",
         company_name: "Adis Technologies",
-        icon: Adis,
+        icon: adis,
         iconBg: "#00053c",
         date: "Feb 2025 - Present",
         points: [
