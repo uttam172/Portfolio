@@ -131,8 +131,8 @@ export const experience = [
     },
     {
         title: "Full stack Developer",
-        company_name: "Peacock Technologies",
-        icon: peacock,
+        company_name: "Adis Technologies",
+        icon: Adis,
         iconBg: "#00053c",
         date: "Feb 2025 - Present",
         points: [
