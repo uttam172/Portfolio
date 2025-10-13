@@ -1,9 +1,9 @@
 import hero from './hero.jpg'
 import nanomine from './nanomineTechnolabs.png'
-import peacock from './peacockTechnologies.png'
+import adis from './adisTechnologies.png'
 
 export {
     hero,
     nanomine,
-    peacock,
+    adis,
 }
