@@ -104,11 +104,11 @@ export const skills = [
 
 export const experience = [
     {
-        title: "React.js Developer",
-        company_name: "Nanomine Technolabs LLP.",
-        icon: nanomine,
-        iconBg: "#f1f1f1",
-        date: "Feb 2024 - Jul 2024",
+        title: "Full stack Developer",
+        company_name: "Adis Technologies",
+        icon: Adis,
+        iconBg: "#00053c",
+        date: "Feb 2025 - Present",
         points: [
             "Developing and maintaining web applications using React.js and other related technologies.",
             "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
@@ -130,18 +130,18 @@ export const experience = [
         ],
     },
     {
-        title: "Full stack Developer",
-        company_name: "Adis Technologies",
-        icon: Adis,
-        iconBg: "#00053c",
-        date: "Feb 2025 - Present",
+        title: "React.js Developer",
+        company_name: "Nanomine Technolabs LLP.",
+        icon: nanomine,
+        iconBg: "#f1f1f1",
+        date: "Feb 2024 - Jul 2024",
         points: [
             "Developing and maintaining web applications using React.js and other related technologies.",
             "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
             "Implementing responsive design and ensuring cross-browser compatibility.",
             "Participating in code reviews and providing constructive feedback to other developers.",
         ],
-    },
+    }
 ];
 
 export const socialLinks = [
