@@ -107,7 +107,7 @@ export const experience = [
         title: "Full stack Developer",
         company_name: "Adis Technologies",
         icon: adis,
-        iconBg: "#00053c",
+        iconBg: "#f1f1f1",
         date: "Feb 2025 - Present",
         points: [
             "Developing and maintaining web applications using React.js and other related technologies.",
